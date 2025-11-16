@@ -15,5 +15,3 @@ Travel Plan Management System
 - Find a cost efficient plan\
 ![finding a custom plan ss](https://github.com/AbhilashaBansal/travel_plan__/blob/main/Images/booking_custom_plan.png?raw=true)
 
-- Make a booking\
-![book plan/ package ss](https://github.com/AbhilashaBansal/travel_plan__/blob/main/Images/making_booking.png?raw=true)
